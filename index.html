@@ -86,7 +86,7 @@ it.push(o)}}return it}
 const items=build(),root=document.documentElement,main=document.getElementById('main'),mb=document.getElementById('mb');
 const now=new Date(),today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()),inYear=now.getFullYear()===Y;
 let tab=location.hash==='#deacons'?'dc':'pr',cur=inYear?now.getMonth():0;
-const names=['أنطونيوس','مارجرجس','العدرا'];
+const names=['كـ.أنطونيوس','كـ.مارجرجس','كـ.العذراء'];
 const card=(o,nx)=>{const v=tab==='dc'?o.dc:o.pr;return`<article class="day ${o.fri?'fri':'sun'}${nx?' next':''}"><div class="top"><span class="chip">${o.fri?'جمعة':'أحد'}</span><span class="num">${ar(o.d)}</span><span class="mn">${G[o.m]}</span><span class="cp">${o.cop}</span></div><div class="cells">${v.map((x,i)=>`<div><small>${names[i]}</small><b>${x}</b></div>`).join('')}</div></article>`};
 function render(){root.dataset.tab=tab;
 document.getElementById('t-pr').setAttribute('aria-pressed',tab==='pr');document.getElementById('t-dc').setAttribute('aria-pressed',tab==='dc');
